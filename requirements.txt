@@ -1,0 +1,5 @@
+# No external dependencies required for this basic version.
+# If you were to add advanced AI features, you might add:
+# - transformers
+# - torch
+# - tensorflow
